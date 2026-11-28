@@ -1,0 +1,32 @@
+# Node / Companion Web Inspector
+node_modules/
+dist/
+coverage/
+
+# Android / Gradle / GitHub Sync
+*.iml
+.gradle/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+app/build/
+app/release/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Keystores & Signing Secrets (NEVER commit signing keys!)
+*.jks
+*.keystore
+keystore.properties
+
+# OS / Logs
+.DS_Store
+*.log
+.env*
+!.env.example

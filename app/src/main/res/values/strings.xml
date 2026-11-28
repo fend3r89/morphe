@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MorpheBridge</string>
+    <string name="app_functions_display_description">Bridge playback queries and media session transport commands to Morphe YouTube Music.</string>
+</resources>

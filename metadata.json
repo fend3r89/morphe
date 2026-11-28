@@ -1,0 +1,6 @@
+{
+  "name": "MorpheBridge",
+  "description": "Native Android (Kotlin + Jetpack Compose) playback bridge between Android AppFunctions and Morphe YouTube Music for Android 16 / HyperOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
